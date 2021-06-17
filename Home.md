@@ -1,1 +1,2 @@
-Welcome to the f12020-udp wiki!
+## Table of Contents
+### [Config File Reference](Config Files)
