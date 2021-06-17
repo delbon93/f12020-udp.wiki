@@ -1,2 +1,2 @@
 ## Table of Contents
-### [Config File Reference](Config Files)
+### [[Config File Reference|Config Files]]
