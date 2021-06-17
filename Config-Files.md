@@ -2,10 +2,10 @@
 
 The server application reads a JSON file named "config.json".
 
-## Keys
 The following is an overview of all keys the server will recognize.
 A '/' in the key name refers to JSON nested object structure.
 Example: if the key is named 'key1/key2', it refers to the following structure within the config file:
+
 `
 {
   "key1": {  
@@ -15,11 +15,14 @@ Example: if the key is named 'key1/key2', it refers to the following structure w
 `
 
 However, if the key is literally named 'key1/key2' in the JSON file, it will still be recognized:
+
 `
 {
   "key1/key2": value
 }
 `
+
+## Keys
 
 ### `configFiles`
 ###### Type: list of strings
